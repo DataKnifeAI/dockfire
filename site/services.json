@@ -172,6 +172,15 @@
       "check": { "host": "stoat.dataknife.net", "port": 443 }
     },
     {
+      "name": "Freya",
+      "kind": "studio",
+      "description": "NL image studio (UI + API + MCP).",
+      "admin": "https://freya.dataknife.net/",
+      "favicon": "assets/icons/freya-favicon.png",
+      "vendor": "assets/icons/freya-vendor.svg",
+      "check": { "host": "freya.dataknife.net", "port": 443 }
+    },
+    {
       "name": "Palworld",
       "kind": "gameserver",
       "description": "Palworld dedicated server admin UI.",

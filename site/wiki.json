@@ -207,6 +207,21 @@
       ]
     },
     {
+      "id": "create",
+      "title": "Create",
+      "entries": [
+        {
+          "name": "Freya",
+          "summary": "Natural-language image studio at https://freya.dataknife.net/.",
+          "used_for": [
+            "Everyone: open the URL \u2014 describe an image in plain language, optionally ask for suggestions, then generate and browse the gallery",
+            "Agents: MCP at https://freya.dataknife.net/mcp",
+            "Operators: FreyaStudio CR in namespace freya \u00b7 DataKnifeAI/freya"
+          ]
+        }
+      ]
+    },
+    {
       "id": "game-servers",
       "title": "Game servers",
       "entries": [

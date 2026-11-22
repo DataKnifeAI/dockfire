@@ -225,6 +225,18 @@
           "statusName": "Stoat"
         },
         {
+          "name": "Freya",
+          "blurb": "Natural-language image studio \u2014 describe, plan, generate, and browse the gallery.",
+          "help": "Open freya.dataknife.net in a browser. Describe what you want in plain language; optionally ask for suggestions, then generate via cloud image models or the local diffusion worker. MCP for agents is at /mcp. Operators: FreyaStudio CR in namespace freya (DataKnifeAI/freya).",
+          "url": "https://freya.dataknife.net/",
+          "linkLabel": "Open studio",
+          "audience": "everyone",
+          "category": "Studio",
+          "favicon": "assets/icons/freya-favicon.png",
+          "vendor": "assets/icons/freya-vendor.svg",
+          "statusName": "Freya"
+        },
+        {
           "name": "Container registry",
           "blurb": "Harbor \u2014 private images the clusters pull.",
           "help": "Deploy failures that say image pull often start here.",

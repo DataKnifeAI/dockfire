@@ -1,4 +1,4 @@
-const ICON_VER = "36";
+const ICON_VER = "37";
 const THEME_KEY = "dockfire-theme";
 const THEME_ORDER = ["system", "dark", "light"];
 const THEME_LABELS = { system: "Theme: System", dark: "Theme: Dark", light: "Theme: Light" };
@@ -11,6 +11,7 @@ const HOME_SERVICE_GROUPS = [
   { id: "shares", label: "Shares", names: ["Movies", "Shows", "Photos", "Anime"] },
   { id: "games", label: "Games", names: ["Palworld", "Windrose", "Satisfactory", "Dragonwilds", "Minecraft", "Terraria"] },
   { id: "comms", label: "Comms", names: ["Stoat"] },
+  { id: "create", label: "Create", names: ["Freya"] },
   { id: "print", label: "Print", names: ["Brother printer"] },
 ];
 const HOME_SERVICE_NAMES = HOME_SERVICE_GROUPS.flatMap((g) => g.names);
