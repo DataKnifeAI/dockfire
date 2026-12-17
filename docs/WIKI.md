@@ -53,4 +53,4 @@ Rendered live in the site **Guide** section (same content as `site/wiki.json`).
 
 - [DataKnifeAI on GitHub](https://github.com/DataKnifeAI)
 - [DockFire on GitHub](https://github.com/DataKnifeAI/dockfire)
-- [DockFire on GitLab](https://gitlab.com/dk-raas/dkai/dockfire)
+- [DockFire on GitLab](https://gitlab.com/dk-raas/dkai/tools/dockfire)
