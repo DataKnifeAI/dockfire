@@ -1,0 +1,19 @@
+name: Lint
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  lint:
+    name: lint
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Parse site JSON
+        run: python3 -c "from pathlib import Path; import json; [json.loads(p.read_text()) for p in sorted(Path('site').glob('*.json'))]"
+      - name: Bash syntax
+        run: bash -n scripts/run-local.sh scripts/apply-energy-secret.sh deploy/entrypoint.sh
+      - uses: astral-sh/ruff-action@v3
+        with:
+          args: check --select E,F,W --ignore E501 checker tests
