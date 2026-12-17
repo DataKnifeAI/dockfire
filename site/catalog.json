@@ -538,7 +538,7 @@
           "name": "DockFire on GitLab",
           "blurb": "Internal mirror for the lab\u2019s GitOps path.",
           "help": "Prefer GitHub for public discussion.",
-          "url": "https://gitlab.com/dk-raas/dkai/dockfire",
+          "url": "https://gitlab.com/dk-raas/dkai/tools/dockfire",
           "audience": "admin",
           "category": "Org",
           "favicon": "assets/icons/gitlab-favicon.png",

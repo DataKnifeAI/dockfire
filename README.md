@@ -17,7 +17,7 @@ Built for family members and operators alike: a searchable launcher (Heimdall/Da
 
 Internal site: <https://dockfire.dataknife.net/>  
 GitHub: <https://github.com/DataKnifeAI/dockfire>  
-GitLab mirror: <https://gitlab.com/dk-raas/dkai/dockfire>
+GitLab mirror: <https://gitlab.com/dk-raas/dkai/tools/dockfire>
 
 - **Catalog** — `site/catalog.json` (family-facing local + external launcher)
 - **Health probes** — `site/services.json` (hostname-based; LAN overlay gitignored)
