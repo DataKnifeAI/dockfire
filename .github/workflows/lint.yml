@@ -16,4 +16,4 @@ jobs:
         run: bash -n scripts/run-local.sh scripts/apply-energy-secret.sh deploy/entrypoint.sh
       - uses: astral-sh/ruff-action@v3
         with:
-          args: --select E,F,W --ignore E501 checker tests
+          args: check --select E,F,W --ignore E501 checker tests
